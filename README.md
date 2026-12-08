@@ -62,16 +62,22 @@ The application consists of the following activities and classes:
 - **UserProfileActivity**: The user profile screen where personal details can be viewed and edited. Uses the `AuthManager` class to manage login status and provides the option to log out.
 - **AuthManager**: Manages user authentication in the app. It maintains information about whether the user is logged in and provides methods for managing this state.
 
+## Screenshots
+
+<!-- Add app screenshots here -->
+
 ## Installation
 
 To run the application on your device, follow these steps:
 
 1. Clone the repository:
 
-   git clone https://github.com/your-username/langup.git
+   ```bash
+   git clone https://github.com/dmysyq/LangUp.git
+   ```
 
-3. Open the project in [Android Studio](https://developer.android.com/studio).
+2. Open the project in [Android Studio](https://developer.android.com/studio).
 
-4. Sync the project with Gradle.
+3. Sync the project with Gradle.
 
-5. Run the application on an emulator or connected device.
+4. Run the application on an emulator or connected device.
